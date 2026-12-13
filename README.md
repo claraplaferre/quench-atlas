@@ -1,11 +1,6 @@
 
 # QuenchAtlas
 
-![CI](https://github.com/claraplaferre/quench-atlas/actions/workflows/ci.yml/badge.svg)
-![Python](https://img.shields.io/badge/Python-3.14-blue)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-blue)
-![License](https://img.shields.io/badge/License-MIT-green)
-
 ### Scientific Data Engineering & Statistical Analysis
 
 QuenchAtlas is an end-to-end scientific software
