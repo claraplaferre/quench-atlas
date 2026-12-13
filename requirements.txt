@@ -1,0 +1,14 @@
+numpy
+pandas
+psycopg[binary]
+python-dotenv
+pytest
+pytest-cov
+jupyterlab
+ipykernel
+matplotlib
+scipy
+fastapi
+uvicorn
+jinja2
+httpx2

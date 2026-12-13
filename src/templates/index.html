@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>QuenchAtlas | Scientific Data Explorer</title>
+
+    <link rel="stylesheet"
+          href="/static/css/dashboard.css">
+
+    <script src="/static/js/dashboard.js" defer></script>
+</head>
+
+<body>
+    <header class="topbar">
+        <div>
+            <h1>QUENCHATLAS</h1>
+            <p>Scientific Data Explorer</p>
+        </div>
+
+        <div class="header-links">
+            <span id="connection-status"
+                  role="status">Connecting...</span>
+            <a href="/docs">API Documentation</a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <span class="eyebrow">
+                EXPERIMENTAL DATA PLATFORM
+            </span>
+
+            <h2>Superconducting Magnet Training</h2>
+
+            <p>
+                Explore validated experimental data,
+                statistical models and laboratory comparisons.
+            </p>
+
+            <div class="notice">
+                Synthetic experimental data.
+                Research prototype, not a physical
+                magnet qualification system.
+            </div>
+        </section>
+
+        <div id="error-message"
+             role="alert"
+             hidden></div>
+
+        <section class="metrics">
+            <article class="metric">
+                <span>Validated events</span>
+                <strong id="event-count">--</strong>
+            </article>
+
+            <article class="metric">
+                <span>Magnets</span>
+                <strong id="magnet-count">--</strong>
+            </article>
+
+            <article class="metric">
+                <span>Campaigns</span>
+                <strong id="campaign-count">--</strong>
+            </article>
+
+            <article class="metric">
+                <span>Data completeness</span>
+                <strong id="completeness">--</strong>
+            </article>
+        </section>
+
+        <section class="panel">
+            <div class="section-header">
+                <div>
+                    <h2>Magnet Training Explorer</h2>
+                    <p>Observed and fitted training curves</p>
+                </div>
+
+                <div>
+                    <label for="magnet-select">
+                        Select magnet
+                    </label>
+
+                    <select id="magnet-select"
+                            disabled></select>
+                </div>
+            </div>
+
+            <div id="training-chart"
+                 class="chart"></div>
+
+            <div class="legend">
+                <span class="lab-a">● LAB-A</span>
+                <span class="lab-b">● LAB-B</span>
+                <span>Points: observations</span>
+                <span>Lines: fitted models</span>
+            </div>
+
+            <h3>Model Parameter Estimates</h3>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Laboratory</th>
+                            <th>Asymptote (kA)</th>
+                            <th>95% CI (kA)</th>
+                            <th>Amplitude (kA)</th>
+                            <th>Tau</th>
+                            <th>RMSE (kA)</th>
+                            <th>R²</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="model-table"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="section-header">
+                <div>
+                    <h2>Statistical Anomaly Detection</h2>
+                    <p>Magnet-level modified Z-scores</p>
+                </div>
+
+                <span id="anomaly-count">--</span>
+            </div>
+
+            <div id="anomaly-chart"
+                 class="chart"></div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Magnet</th>
+                            <th>Mean asymptote (kA)</th>
+                            <th>Modified Z-score</th>
+                            <th>Classification</th>
+                        </tr>
+                    </thead>
+                    <tbody id="anomaly-table"></tbody>
+                </table>
+            </div>
+
+            <p class="footnote">
+                Flagged observations are candidates for
+                further investigation, not defective magnets.
+            </p>
+        </section>
+
+        <section class="panel">
+            <h2>Paired Laboratory Comparison</h2>
+
+            <p>Estimated differences: LAB-B minus LAB-A.</p>
+
+            <div id="comparison-metrics"
+                 class="metrics"></div>
+
+            <h3>Bland–Altman Agreement Analysis</h3>
+
+            <div id="comparison-chart"
+                 class="chart"></div>
+
+            <p id="statistical-conclusion"
+               class="footnote"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        QuenchAtlas · Scientific Data Engineering
+        & Applied Statistics · Version 0.1.0
+    </footer>
+</body>
+</html>
