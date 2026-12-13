@@ -461,11 +461,6 @@ observability engineering and system reliability.
 
 ## Disclaimer
 
-QuenchAtlas is an independent educational and
-research-oriented software prototype.
+QuenchAtlas is an independent, research-oriented software prototype based entirely on synthetic experimental data.
 
-It is not affiliated with CERN or Proton and does
-not contain confidential experimental data.
-
-The software is not a validated physical magnet
-qualification or engineering decision system.
+The software is intended for scientific exploration and methodological demonstration, not for validated magnet qualification or engineering decision-making.
