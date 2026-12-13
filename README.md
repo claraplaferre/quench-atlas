@@ -448,6 +448,26 @@ The persistent database volume is retained.
 - OpenTelemetry instrumentation.
 - Automated operational alerting.
 
+
+## References
+
+- *Retraining of the 1232 Main Dipole Magnets in the LHC*.
+  [Publication](https://inspirehep.net/literature/1423499)
+
+- NIST/SEMATECH. *e-Handbook of Statistical Methods:
+  Detection of Outliers*.
+  [NIST](https://itl.nist.gov/div898/handbook/eda/section3/eda35h.htm)
+
+- Bland, J. M., & Altman, D. G. (1986).
+  *Statistical Methods for Assessing Agreement Between
+  Two Methods of Clinical Measurement*. The Lancet.
+  [DOI](https://doi.org/10.1016/S0140-6736(86)90837-8)
+
+- Virtanen, P., et al. (2020).
+  *SciPy 1.0: Fundamental Algorithms for Scientific
+  Computing in Python*. Nature Methods, 17, 261–272.
+  [DOI](https://doi.org/10.1038/s41592-019-0686-2)
+
 ## Author
 
 **Clara Pla Ferré**
